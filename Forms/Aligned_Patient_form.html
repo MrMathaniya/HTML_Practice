@@ -1,0 +1,113 @@
+<html>
+<head>
+<title>
+Patient Form
+</title>
+<style>
+h1
+{
+color:red;
+}
+body
+{
+background-color:deeppink;
+}
+Fieldset
+{
+background-color:cyan;
+}
+input
+{
+background-color:lightgray;
+}
+textarea
+{
+background-color:lightgray;
+}
+select
+{
+background-color:lightgray;
+}
+</style>
+</head>
+<body>
+<Fieldset>
+<legend>
+<h1><b>Patient Form</b></h1>
+</legend>
+<form>
+<table>
+<tr><td>Patient's Name</td>
+<td><input type="text" placeholder="Enter your name"/></td></tr>
+<tr><td>Father's Name</td>
+<td><input type="text" placeholder="Enter your Father's Name"/></td></tr>
+<tr><td>Mob. No.</td>
+<td><input type="number" placeholder="Enter your Mob. No."/></td></tr>
+<tr><td>Email</td>
+<td><input type="email" placeholder="Enter your Email"></td></tr>
+<tr><td>Address</td>
+<td><textarea placeholder="Enter your address"></textarea></td></tr>
+<tr><td>State</td>
+<td><select>
+<option value="">Select Your State</option>
+<option>Andra Pradesh</option>
+<option>Arunchal Pradesh</option>
+<option>Bihar</option>
+<option>Uttar Pradesh</option>
+<option>Uttrakhand</option>
+<option>Punjab</option>
+<option>Haryana</option>
+</select></td></tr>
+<tr><td>City</td>
+<td><select>
+<option value="">Select Your City</option>
+<option>Saharanpur</option>
+<option>Muzzafanagar</option>
+<option>Dehradnun</option>
+<option>Agra</option>
+<option>Muradabad</option>
+<option>Itawa</option>
+<option>Bareilly</option>
+</select></td></tr>
+<tr><td>DOB</td>
+<td><input type="date"/></td></tr>
+<tr><td>Age</td>
+<td><input type="integer" placeholder="Enter your Age"/></td></tr>
+<tr><td>Blood Group</td>
+<td><select>
+<option value="">Select your Blood Group</option>
+<option>A+</option>
+<option>A-</option>
+<option>B+</option>
+<option>B-</option>
+<option>O+</option>
+<option>O-</option>
+<option>AB+</option>
+<option>AB-</option>
+</select></td></tr>
+<tr><td>Emergency Contact Name</td>
+<td><input type="text" placeholder="Enter Emergency Contact Name"/></td></tr>
+<tr><td>Emergency Contact No.</td>
+<td><input type="number" placeholder="Enter Emergency Contact No."/></td></tr>
+<tr><td>State your Allergies(if any)</td>
+<td><input type="text" placeholder="State your Allergies"/></td></tr>
+<tr><td>State your Symptons(if any)</td>
+<td><input type="text" placeholder="State your Symptons"/></td></tr>
+<tr><td>Doctor's Name</td>
+<td><input type="text" placeholder="Enter Doctor's Name"></td></tr>
+<tr><td>Insurance No.(optional)</td>
+<td><input type="number" placeholder="Enter your Insurance No."/></td></tr>
+</table>
+</form>
+Gender
+<input type="radio" name="a"/>Male
+<input type="radio" name="a"/>Female
+<input type="radio" name="a"/>other
+<br/>
+<input type="submit"/>
+<input type="reset"/>
+<input type="button" value="Print" onclick="window.print();"/>
+</Fieldset>
+</body>
+</html>
+
